@@ -89,10 +89,12 @@ int main(void)
 
 
 ## Output  :
+
+ ![off](https://github.com/user-attachments/assets/24739ace-3aee-4c8a-9ae3-278f813fbfe1)
  
 ## Layout of the circuit :
 
- 
+  <img width="1919" height="1142" alt="layout of the circuit" src="https://github.com/user-attachments/assets/692c714f-f924-4a5a-91b9-6f7a5f3ba570" />
  
 ## Result :
 Interfacing a digital Input (Pushbutton ) with ARM microcontroller based IOT development is executed and the results are verified.
